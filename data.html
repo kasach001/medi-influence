@@ -1,0 +1,87 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Data & Trends</title>
+<link rel="stylesheet" href="style.css">
+</head><body id="top">
+<header>
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="Home">
+      <span class="logo" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 3a1 1 0 0 1 1 1v2.126a6 6 0 1 1-2 0V4a1 1 0 0 1 1-1zm0 8a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"/></svg>
+      </span>
+      <b class="siteName">Media & Political Influence</b>
+    </a>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="usa.html">USA</a></li>
+        <li><a href="germany.html">Germany</a></li>
+        <li><a href="platforms.html">Platforms</a></li>
+        <li><a href="risks.html">Risks</a></li>
+        <li><a href="literacy.html">Questions</a></li>
+        <li><a href="cases.html">Cases</a></li>
+        <li><a href="data.html">Data</a></li>
+        <li><a href="glossary.html">Pictures</a></li>
+        <li><a href="sources.html">Sources</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="lang-toggle" id="langToggle" aria-label="Toggle language">
+        <span id="langLabel">EN</span>
+      </button>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9 1 1 0 0 0-1.447-.894 7 7 0 1 1-6.659-12.2A1 1 0 0 0 12 3z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+
+ </header>
+
+<section class="container">
+  <h1 class="reveal">Data & Trends</h1>
+  <p class="reveal">Illustrative charts. Titles note what each chart shows.</p>
+  <div class="grid cols-2">
+    <article class="card reveal"><div class="corner"></div>
+      <h3>Trust in News — snapshot</h3>
+      <canvas id="c1" width="520" height="280" aria-label="Bar chart: trust snapshot"></canvas>
+      <p class="small">Example values: DE higher trust vs. US more polarized.</p>
+    </article>
+    <article class="card reveal"><div class="corner"></div>
+      <h3>Primary News Source Mix</h3>
+      <canvas id="c2" width="520" height="280" aria-label="Donut chart: source mix"></canvas>
+      <p class="small">Example values: TV, Online/Social, Print, Radio.</p>
+    </article>
+  </div>
+  <div class="notice" style="margin-top:14px">
+    <b>Charts:</b>People in Germany trust news more than people in the USA, and in the USA Democrats trust news more than Republicans.Most people get news from online and social media, with TV second, then radio and print.
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <div class="chips"><span class="chip">USA</span><span class="chip">Germany</span><span class="chip">Global</span></div>
+      <p class="small" style="margin-top:10px"><span class="siteName"></span> — Student project · <span id="school"></span></p>
+      <p class="small">Team: <span id="teamNames"></span></p>
+    </div>
+    <div><p class="small"></p></div>
+    <div><a class="btn ghost" href="#top">Back to top</a></div>
+  </div>
+</footer>
+<script src="app.js"></script>
+<script>
+window.pageInit=(Charts)=>{
+  // --------- EDIT THESE ARRAYS WITH REAL DATA ----------
+  const trustLabels = ['Germany (overall)','USA (overall)','USA (Dem)','USA (Rep)'];
+  const trustValues = [64,31,53,11]; // sample snapshot
+  const sourceLabels = ['TV','Online/Social','Print','Radio'];
+  const sourceValues = [44,56,12,18]; // sample global mix illustration
+  // -----------------------------------------------------
+
+  Charts.bar(document.getElementById('c1'), {labels:trustLabels, values:trustValues, title:'Trust in News (illustrative %)'});
+  Charts.donut(document.getElementById('c2'), {labels:sourceLabels, values:sourceValues, title:'Main Source of News (illustrative %)'});
+};
+</script>
+</body></html>

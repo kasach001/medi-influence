@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pictures</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .cases-grid {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+  }
+  .cases-grid article {
+    flex: 1;
+    max-width: 300px;
+    cursor: pointer;
+    text-align: center;
+  }
+  .cases-grid img {
+    width: 100%;
+    border-radius: 12px;
+    transition: transform 0.2s;
+  }
+  .cases-grid img:hover {
+    transform: scale(1.05);
+  }
+
+  /* Lightbox */
+  .lightbox {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.8);
+    justify-content: center;
+    align-items: center;
+  }
+  .lightbox img {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 12px;
+  }
+  .lightbox:target {
+    display: flex;
+  }
+</style>
+</head>
+<body id="top">
+<header>
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="Home">
+      <span class="logo" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 3a1 1 0 0 1 1 1v2.126a6 6 0 1 1-2 0V4a1 1 0 0 1 1-1zm0 8a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"/></svg>
+      </span>
+      <b class="siteName">Media & Political Influence</b>
+    </a>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="usa.html">USA</a></li>
+        <li><a href="germany.html">Germany</a></li>
+        <li><a href="platforms.html">Platforms</a></li>
+        <li><a href="risks.html">Risks</a></li>
+        <li><a href="literacy.html">Questions</a></li>
+        <li><a href="cases.html">Cases</a></li>
+        <li><a href="data.html">Data</a></li>
+        <li><a href="glossary.html">Pictures</a></li>
+        <li><a href="sources.html">Sources</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="lang-toggle" id="langToggle" aria-label="Toggle language">
+        <span id="langLabel">EN</span>
+      </button>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9 1 1 0 0 0-1.447-.894 7 7 0 1 1-6.659-12.2A1 1 0 0 0 12 3z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="container">
+  <h1 class="reveal">Pictures that show the influence of media in politics</h1>
+
+  <!-- Haupt-Cases -->
+  <div class="cases-grid">
+    <article>
+      <h3>1960 US TV Debate</h3>
+      <a href="#img1"><img src="https://tse3.mm.bing.net/th/id/OIP.OckGU18XtTfqeV3Kf3M0bAHaF2?pid=Api" alt="Kennedy vs Nixon Debate 1960"></a>
+    </article>
+    <article>
+      <h3>Arab Spring (2011)</h3>
+      <a href="#img2"><img src="https://tse4.mm.bing.net/th/id/OIP.uc4-KQoqjc7HYp1o2166CAHaEZ?pid=Api" alt="Arab Spring protest 2011"></a>
+    </article>
+    <article>
+      <h3>Also 1960</h3>
+      <a href="#img3"><img src="https://tse3.mm.bing.net/th/id/OIP.VIe_6bLKEsN0HHC1CN0afQHaFj?pid=Api" alt="2016 US Election digital media"></a>
+    </article>
+  </div>
+
+  <!-- Neue Bilder -->
+  <div class="cases-grid">
+    <article>
+      <h3>Social Media & Campaigns</h3>
+      <a href="#img4"><img src="https://tse1.mm.bing.net/th/id/OIP.j77zj_xDuDjFlNRfTXkwPAHaEc?r=0&pid=Api" alt="People and social media wall about politics"></a>
+    </article>
+    <article>
+      <h3>Protests & Mobilization</h3>
+      <a href="#img5"><img src="https://tse4.mm.bing.net/th/id/OIP.R_mmlIpEYTS9n7SGQc2L2wHaEK?r=0&pid=Api" alt="Large political protest with signs and people"></a>
+    </article>
+    <article>
+      <h3>Social Media Debate</h3>
+      <a href="#img6"><img src="https://tse3.mm.bing.net/th/id/OIP.7DGRTYLsBWQIM7g-EpSA8wHaEc?pid=Api" alt="Influence of social media on political campaigns"></a>
+    </article>
+  </div>
+</section>
+
+<!-- Lightbox images -->
+<div id="img1" class="lightbox">
+  <a href="#"><img src="https://tse3.mm.bing.net/th/id/OIP.OckGU18XtTfqeV3Kf3M0bAHaF2?pid=Api" alt=""></a>
+</div>
+<div id="img2" class="lightbox">
+  <a href="#"><img src="https://tse4.mm.bing.net/th/id/OIP.uc4-KQoqjc7HYp1o2166CAHaEZ?pid=Api" alt=""></a>
+</div>
+<div id="img3" class="lightbox">
+  <a href="#"><img src="https://tse3.mm.bing.net/th/id/OIP.VIe_6bLKEsN0HHC1CN0afQHaFj?pid=Api" alt=""></a>
+</div>
+<div id="img4" class="lightbox">
+  <a href="#"><img src="https://tse1.mm.bing.net/th/id/OIP.j77zj_xDuDjFlNRfTXkwPAHaEc?r=0&pid=Api" alt=""></a>
+</div>
+<div id="img5" class="lightbox">
+  <a href="#"><img src="https://tse4.mm.bing.net/th/id/OIP.R_mmlIpEYTS9n7SGQc2L2wHaEK?r=0&pid=Api" alt=""></a>
+</div>
+<div id="img6" class="lightbox">
+  <a href="#"><img src="https://tse3.mm.bing.net/th/id/OIP.7DGRTYLsBWQIM7g-EpSA8wHaEc?pid=Api" alt=""></a>
+</div>
+
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <div class="chips"><span class="chip">USA</span><span class="chip">Germany</span><span class="chip">Global</span></div>
+      <p class="small" style="margin-top:10px"><span class="siteName"></span> — Student project · <span id="school"></span></p>
+      <p class="small">Team: <span id="teamNames"></span></p>
+    </div>
+    <div><p class="small"></p></div>
+    <div><a class="btn ghost" href="#top">Back to top</a></div>
+  </div>
+</footer>
+<script src="app.js"></script>
+<script>window.pageInit=()=>{};</script>
+</body>
+</html>

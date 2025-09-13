@@ -1,0 +1,109 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Case Studies</title>
+<link rel="stylesheet" href="style.css">
+</head><body id="top">
+<header>
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="Home">
+      <span class="logo" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 3a1 1 0 0 1 1 1v2.126a6 6 0 1 1-2 0V4a1 1 0 0 1 1-1zm0 8a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"/></svg>
+      </span>
+      <b class="siteName">Media & Political Influence</b>
+    </a>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="usa.html">USA</a></li>
+        <li><a href="germany.html">Germany</a></li>
+        <li><a href="platforms.html">Platforms</a></li>
+        <li><a href="risks.html">Risks</a></li>
+        <li><a href="literacy.html">Questions</a></li>
+        <li><a href="cases.html">Cases</a></li>
+        <li><a href="data.html">Data</a></li>
+        <li><a href="glossary.html">Pictures</a></li>
+        <li><a href="sources.html">Sources</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="lang-toggle" id="langToggle" aria-label="Toggle language">
+        <span id="langLabel">EN</span>
+      </button>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9 1 1 0 0 0-1.447-.894 7 7 0 1 1-6.659-12.2A1 1 0 0 0 12 3z"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+
+ </header>
+
+<section class="container">
+  <h1 class="reveal">Case Studies</h1>
+  <div class="grid cols-3">
+    <article class="card reveal"><div class="corner"></div>
+      <h3>1960 US TV Debate</h3>
+      <p>People saw Kennedy better on TV, while on radio Nixon sounded stronger — looks became very important in politics.</p>
+      <button class="btn ghost" data-modal="m1">Read more</button>
+    </article>
+    <article class="card reveal"><div class="corner"></div>
+      <h3>Arab Spring (2011)</h3>
+      <p>People used Facebook, Twitter, and YouTube to protest, but change did not always last.</p>
+      <button class="btn ghost" data-modal="m2">Read more</button>
+    </article>
+    <article class="card reveal"><div class="corner"></div>
+      <h3>2016 US Election</h3>
+      <p>Ads targeted small groups, posts went viral, and foreign groups tried to influence the vote.</p>
+      <button class="btn ghost" data-modal="m3">Read more</button>
+    </article>
+  </div>
+</section>
+
+<dialog id="m1"><div class="container">
+  <h3>1960 US TV Debate (Kennedy–Nixon)</h3>
+  <p>In 1960, John F. Kennedy and Richard Nixon had the first big TV debate in the US.
+Radio listeners thought Nixon was better, because of his strong arguments.
+TV viewers thought Kennedy was better, because he looked young, healthy, and confident.
+This showed that in politics, appearance and image are very important – not only words.
+Kennedy’s good look on TV helped him win the election.</p>
+  <div style="text-align:right"><button class="btn ghost" data-close>Close</button></div>
+</div></dialog>
+<dialog id="m2"><div class="container">
+  <h3>Arab Spring (2011)</h3>
+  <p>In 2011, people in many Arab countries protested against their governments.
+They used Facebook, Twitter, and YouTube to organize rallies and share news.
+Social media helped to avoid government censorship.
+It was powerful for starting protests, but it did not always bring long-lasting reforms.</p>
+  <div style="text-align:right"><button class="btn ghost" data-close>Close</button></div>
+</div></dialog>
+<dialog id="m3"><div class="container">
+  <h3>2016 US Election</h3>
+  <p>In 2016, the US election was strongly shaped by social media. Campaigns used micro-targeting to send ads to very specific groups of people. Viral posts and memes spread quickly online and influenced public opinion. Foreign groups also tried to affect the election through online campaigns. These new tools changed how political campaigns worked.</p>
+  <div style="text-align:right"><button class="btn ghost" data-close>Close</button></div>
+</div></dialog>
+
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <div class="chips"><span class="chip">USA</span><span class="chip">Germany</span><span class="chip">Global</span></div>
+      <p class="small" style="margin-top:10px"><span class="siteName"></span> — Student project · <span id="school"></span></p>
+      <p class="small">Team: <span id="teamNames"></span></p>
+    </div>
+    <div><p class="small"></p></div>
+    <div><a class="btn ghost" href="#top">Back to top</a></div>
+  </div>
+</footer>
+<script src="app.js"></script>
+<script>
+window.pageInit=()=>{
+  // open/close modals
+  document.querySelectorAll('[data-modal]').forEach(btn=>{
+    btn.addEventListener('click',()=> document.getElementById(btn.dataset.modal).showModal());
+  });
+  document.querySelectorAll('[data-close]').forEach(btn=>{
+    btn.addEventListener('click',()=> btn.closest('dialog').close());
+  });
+};
+</script>
+</body></html>
